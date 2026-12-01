@@ -1,1 +1,7 @@
-# BOLTX-B11
+echo "# BOLTX" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/omarthabet999os-cloud/BOLTX.git
+git push -u origin main
